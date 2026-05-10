@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NurAI Muslim Assistant</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- Library untuk merender Markdown agar jawaban AI rapi -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.0.6/purify.min.js"></script>
+</head>
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <div class="logo">🌙</div>
+            <h1>NurAI Muslim Assistant</h1>
+            <button id="theme-toggle" class="theme-btn" title="Toggle Dark Mode">
+                <span class="mode-icon">🌓</span>
+            </button>
+        </header>
+        <div id="chat-box" class="chat-box"></div>
+        <form id="chat-form" class="chat-input-area">
+            <input type="text" id="user-input" placeholder="Ask about Islam..." autocomplete="off">
+            <button type="submit" id="send-btn">Send</button>
+        </form>
+        <footer class="footer">
+            <p>created by Teuku Hakim</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

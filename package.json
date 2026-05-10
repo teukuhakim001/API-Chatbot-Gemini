@@ -1,0 +1,28 @@
+{
+  "name": "api-chatbot-gemini",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/teukuhakim001/API-Chatbot-Gemini.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/teukuhakim001/API-Chatbot-Gemini/issues"
+  },
+  "homepage": "https://github.com/teukuhakim001/API-Chatbot-Gemini#readme",
+  "dependencies": {
+    "@google/genai": "^2.0.1",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  }
+}
